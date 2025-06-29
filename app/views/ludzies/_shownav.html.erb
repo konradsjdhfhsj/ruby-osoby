@@ -1,0 +1,16 @@
+<ul class="nav">
+  <li class="nav-item">
+    <a class="nav-link active" href="#"><a class="nav-link" href="<%= edit_ludzy_path(@ludzy) %>">Edytuj osobe</a>
+</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#"><%= button_to "Usun osobe", ludzy_path(@ludzy), method: :delete, data: { confirm: "Are you sure?" }, class: "nav-link btn btn-link p-0" %>
+</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="/">Glowna</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link disabled" href="#">Disabled</a>
+  </li>
+</ul>

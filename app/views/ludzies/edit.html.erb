@@ -1,0 +1,12 @@
+<% content_for :title, "Editing ludzie" %>
+
+<h1>Editing ludzie</h1>
+
+<%= render "form", ludzy: @ludzy %>
+
+<br>
+
+<div>
+  <%= link_to "Show this ludzie", @ludzy %> |
+  <%= link_to "Back to ludzies", ludzies_path %>
+</div>
